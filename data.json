@@ -1,7 +1,86 @@
 {
   "success": true,
-  "timestamp": "2026-12-04T17:53:45.708Z",
+  "timestamp": "2026-12-05T00:14:49.643Z",
   "data": [
+    {
+      "address": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY",
+      "symbol": "MOODENG",
+      "name": "Moo Deng",
+      "decimals": 6,
+      "icon": "https://ipfs.io/ipfs/Qmf1g7dJZNDJHRQru7E7ENwDjcvu7swMUB6x9ZqPXr4RV2",
+      "created_time": 1725989127,
+      "website": "https://x.com/i/communities/1833493731305263473",
+      "twitter": "https://x.com/MooDengSOL",
+      "holder": 68351,
+      "market_cap": 21783329,
+      "price": 0.022,
+      "price_change_24h": -20.55,
+      "volume_24h": 310776.08,
+      "pool_address": "solana_22WrmyTj8x2TRVQen3fxxi2r4Rn6JDHWoMTpsSmn8RUd",
+      "ath": 0.2866290200956893,
+      "ath_timestamp": 1748131200,
+      "ath_pool": "22WrmyTj8x2TRVQen3fxxi2r4Rn6JDHWoMTpsSmn8RUd",
+      "dexId": "raydium",
+      "pairAddress": "22WrmyTj8x2TRVQen3fxxi2r4Rn6JDHWoMTpsSmn8RUd",
+      "txns_24h": {
+        "buys": 1873,
+        "sells": 1358
+      },
+      "fdv_usd": 21783329,
+      "total_reserve_in_usd": 1463076.22,
+      "tags": [
+        "moonshot",
+        "binanceAlpha"
+      ],
+      "first_signal": {
+        "timestamp": 1748035506,
+        "price": 0.2730061402
+      },
+      "metrics": {
+        "uniqueWallets": 1,
+        "inflow24h": 1.8749637137129938,
+        "trades": [
+          {
+            "timestamp": "2026-12-04T19:00:16.000Z",
+            "type": "SWAP",
+            "amount": 2389.955289,
+            "usdValue": 61.11329755708873,
+            "wallet": {
+              "address": "BieeZkdnBAgNYknzo3RH2vku7FcPkFZMZmRJANh2TpW",
+              "name": "degenai71x"
+            }
+          },
+          {
+            "timestamp": "2026-12-04T19:00:15.000Z",
+            "type": "BUY",
+            "amount": 2463.856491,
+            "usdValue": 62.98826127080172,
+            "wallet": {
+              "address": "BieeZkdnBAgNYknzo3RH2vku7FcPkFZMZmRJANh2TpW",
+              "name": "degenai71x"
+            }
+          }
+        ]
+      },
+      "walletPortfolios": [
+        {
+          "address": "BieeZkdnBAgNYknzo3RH2vku7FcPkFZMZmRJANh2TpW",
+          "name": "degenai71x",
+          "score": 0.5,
+          "tokens": [
+            {
+              "token_address": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY",
+              "balance": 369.415678,
+              "token_price": 0.022,
+              "token_decimals": 6,
+              "token_symbol": "MOODENG",
+              "token_name": "Moo Deng",
+              "value": 8.127144916
+            }
+          ]
+        }
+      ]
+    },
     {
       "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "symbol": "PUMP",
@@ -11,11 +90,11 @@
       "created_time": 1752153028,
       "website": "",
       "twitter": "",
-      "holder": 465675,
-      "market_cap": 883130483,
-      "price": 0.002515,
-      "price_change_24h": -3.52,
-      "volume_24h": 5521909.74,
+      "holder": 467840,
+      "market_cap": 763764887,
+      "price": 0.002175,
+      "price_change_24h": -16.03,
+      "volume_24h": 8994701.18,
       "pool_address": "solana_2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
       "ath": 0.006798297685372405,
       "ath_timestamp": 1791072000,
@@ -23,11 +102,11 @@
       "dexId": "pumpswap",
       "pairAddress": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
       "txns_24h": {
-        "buys": 4712,
-        "sells": 6937
+        "buys": 7460,
+        "sells": 11651
       },
-      "fdv_usd": 2064401958,
-      "total_reserve_in_usd": 18043748.88,
+      "fdv_usd": 1785373461,
+      "total_reserve_in_usd": 16793117.09,
       "tags": [
         "moonshot"
       ],
@@ -80,98 +159,10 @@
             {
               "token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
               "balance": 0,
-              "token_price": 0.002515,
+              "token_price": 0.002175,
               "token_decimals": 6,
               "token_symbol": "PUMP",
               "token_name": "Pump",
-              "value": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "address": "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4",
-      "symbol": "PLTRx",
-      "name": "Palantir xStock",
-      "decimals": 8,
-      "icon": "https://xstocks-metadata.backed.fi/logos/tokens/PLTRx.png",
-      "created_time": 1749634846,
-      "website": "",
-      "twitter": "",
-      "holder": 12399,
-      "market_cap": 2824964,
-      "price": 178.079,
-      "price_change_24h": -3.72,
-      "volume_24h": 67880.79,
-      "pool_address": "solana_5bY2fh9rgTYaBDxFGFJmddhaDkm5zwiWP6b2ZsjJZyP",
-      "ath": 263.06858863480954,
-      "ath_timestamp": 1788811200,
-      "ath_pool": "5bY2fh9rgTYaBDxFGFJmddhaDkm5zwiWP6b2ZsjJZyP",
-      "dexId": "orca",
-      "pairAddress": "5bY2fh9rgTYaBDxFGFJmddhaDkm5zwiWP6b2ZsjJZyP",
-      "txns_24h": {
-        "buys": 715,
-        "sells": 968
-      },
-      "fdv_usd": 25976651,
-      "total_reserve_in_usd": 90036.98,
-      "tags": [
-        "moonshot"
-      ],
-      "first_signal": {
-        "timestamp": 1788742570,
-        "price": 175.31
-      },
-      "metrics": {
-        "uniqueWallets": 1,
-        "inflow24h": -334.3811904189259,
-        "trades": [
-          {
-            "timestamp": "2026-12-03T22:02:42.000Z",
-            "type": "SELL",
-            "amount": 1.85407973,
-            "usdValue": 335.978632,
-            "wallet": {
-              "address": "8deJ9xeUvXSJwicYptA9mHsU2rN2pDx37KWzkDkEXhU6",
-              "name": "cooker"
-            }
-          },
-          {
-            "timestamp": "2026-12-03T22:02:41.000Z",
-            "type": "SWAP",
-            "amount": 1.85884642,
-            "usdValue": 341.2638934189259,
-            "wallet": {
-              "address": "8deJ9xeUvXSJwicYptA9mHsU2rN2pDx37KWzkDkEXhU6",
-              "name": "cooker"
-            }
-          },
-          {
-            "timestamp": "2026-12-03T22:02:41.000Z",
-            "type": "BUY",
-            "amount": 1.8675476,
-            "usdValue": 342.861335,
-            "wallet": {
-              "address": "8deJ9xeUvXSJwicYptA9mHsU2rN2pDx37KWzkDkEXhU6",
-              "name": "cooker"
-            }
-          }
-        ]
-      },
-      "walletPortfolios": [
-        {
-          "address": "8deJ9xeUvXSJwicYptA9mHsU2rN2pDx37KWzkDkEXhU6",
-          "name": "cooker",
-          "score": 2,
-          "tokens": [
-            {
-              "token_address": "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4",
-              "balance": 0,
-              "token_price": 178.079,
-              "token_decimals": 8,
-              "token_symbol": "PLTRx",
-              "token_name": "Palantir xStock",
               "value": 0
             }
           ]
@@ -192,11 +183,11 @@
         "created_time": 1752153028,
         "website": "",
         "twitter": "",
-        "holder": 465675,
-        "market_cap": 883130483,
-        "price": 0.002515,
-        "price_change_24h": -3.52,
-        "volume_24h": 5521909.74,
+        "holder": 467840,
+        "market_cap": 763764887,
+        "price": 0.002175,
+        "price_change_24h": -16.03,
+        "volume_24h": 8994701.18,
         "pool_address": "solana_2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
         "ath": 0.006798297685372405,
         "ath_timestamp": 1791072000,
@@ -204,11 +195,11 @@
         "dexId": "pumpswap",
         "pairAddress": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
         "txns_24h": {
-          "buys": 4712,
-          "sells": 6937
+          "buys": 7460,
+          "sells": 11651
         },
-        "fdv_usd": 2064401958,
-        "total_reserve_in_usd": 18043748.88,
+        "fdv_usd": 1785373461,
+        "total_reserve_in_usd": 16793117.09,
         "tags": [
           "moonshot"
         ],
@@ -261,98 +252,10 @@
               {
                 "token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
                 "balance": 0,
-                "token_price": 0.002515,
+                "token_price": 0.002175,
                 "token_decimals": 6,
                 "token_symbol": "PUMP",
                 "token_name": "Pump",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "address": "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4",
-        "symbol": "PLTRx",
-        "name": "Palantir xStock",
-        "decimals": 8,
-        "icon": "https://xstocks-metadata.backed.fi/logos/tokens/PLTRx.png",
-        "created_time": 1749634846,
-        "website": "",
-        "twitter": "",
-        "holder": 12399,
-        "market_cap": 2824964,
-        "price": 178.079,
-        "price_change_24h": -3.72,
-        "volume_24h": 67880.79,
-        "pool_address": "solana_5bY2fh9rgTYaBDxFGFJmddhaDkm5zwiWP6b2ZsjJZyP",
-        "ath": 263.06858863480954,
-        "ath_timestamp": 1788811200,
-        "ath_pool": "5bY2fh9rgTYaBDxFGFJmddhaDkm5zwiWP6b2ZsjJZyP",
-        "dexId": "orca",
-        "pairAddress": "5bY2fh9rgTYaBDxFGFJmddhaDkm5zwiWP6b2ZsjJZyP",
-        "txns_24h": {
-          "buys": 715,
-          "sells": 968
-        },
-        "fdv_usd": 25976651,
-        "total_reserve_in_usd": 90036.98,
-        "tags": [
-          "moonshot"
-        ],
-        "first_signal": {
-          "timestamp": 1788742570,
-          "price": 175.31
-        },
-        "metrics": {
-          "uniqueWallets": 1,
-          "inflow24h": -334.3811904189259,
-          "trades": [
-            {
-              "timestamp": "2026-12-03T22:02:42.000Z",
-              "type": "SELL",
-              "amount": 1.85407973,
-              "usdValue": 335.978632,
-              "wallet": {
-                "address": "8deJ9xeUvXSJwicYptA9mHsU2rN2pDx37KWzkDkEXhU6",
-                "name": "cooker"
-              }
-            },
-            {
-              "timestamp": "2026-12-03T22:02:41.000Z",
-              "type": "SWAP",
-              "amount": 1.85884642,
-              "usdValue": 341.2638934189259,
-              "wallet": {
-                "address": "8deJ9xeUvXSJwicYptA9mHsU2rN2pDx37KWzkDkEXhU6",
-                "name": "cooker"
-              }
-            },
-            {
-              "timestamp": "2026-12-03T22:02:41.000Z",
-              "type": "BUY",
-              "amount": 1.8675476,
-              "usdValue": 342.861335,
-              "wallet": {
-                "address": "8deJ9xeUvXSJwicYptA9mHsU2rN2pDx37KWzkDkEXhU6",
-                "name": "cooker"
-              }
-            }
-          ]
-        },
-        "walletPortfolios": [
-          {
-            "address": "8deJ9xeUvXSJwicYptA9mHsU2rN2pDx37KWzkDkEXhU6",
-            "name": "cooker",
-            "score": 2,
-            "tokens": [
-              {
-                "token_address": "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4",
-                "balance": 0,
-                "token_price": 178.079,
-                "token_decimals": 8,
-                "token_symbol": "PLTRx",
-                "token_name": "Palantir xStock",
                 "value": 0
               }
             ]
